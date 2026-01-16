@@ -52,6 +52,10 @@ https://docs.livekit.io
 -   Livestreaming from OBS Studio ([source](https://github.com/livekit-examples/livestream))
 -   [AI voice assistant using ChatGPT](https://livekit.io/kitt) ([source](https://github.com/livekit-examples/kitt))
 
+## Local Examples
+
+-   [India-ready voice agent (telephony + LocalAI)](examples/india-voice-agent/README.md)
+
 ## Ecosystem
 
 -   [Agents](https://github.com/livekit/agents): build real-time multimodal AI applications with programmable backend participants
